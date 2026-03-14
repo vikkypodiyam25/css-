@@ -1,0 +1,62 @@
+body{
+
+    height: 600px;
+    margin: auto;
+    text-align: center;
+    padding: 30px;
+}
+
+h1{
+    font-size: 50px;
+    text-shadow: 10px 2px 4px rgb(231, 202, 59);
+}
+
+.kumar{
+    background-color: rgb(155, 155, 148);
+    padding: 60px;
+    margin: 30px;
+    border-radius: 20px;
+    box-shadow: 10px 5px 5px 2px;
+
+}
+
+label{
+    max-width: 20px;
+    margin: 200px;
+    font-size: larger;
+
+}
+
+input{
+    padding: 10px;
+    margin: auto;
+    text-align: center;
+}
+
+select{
+    margin: 10px;
+    padding: 10px;
+    font-size: 20px;
+}
+
+button{
+    background-color: rgb(99, 99, 189);
+    border: none;
+    height: 40px;
+    width: 80px;
+    margin: 30px;
+    border-radius: 20px;
+    font-size: larger;
+}
+
+:hover.red{
+    background-color: rgb(53, 12, 253);
+    transform: scale(1.1);
+    transition: 1s;
+    
+}
+
+textarea{
+    text-align: center;
+    padding: 5px;
+}
